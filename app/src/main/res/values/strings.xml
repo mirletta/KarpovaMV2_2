@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">karpovamv2_2</string>
+    <string name="title_name">Введите фамилию и имя</string>
+    <string name="hint_fullname">Фамилия и имя</string>
+    <string name="button_next">Далее</string>
+    <string name="title_info">Информация о пользователе</string>
+    <string name="text_name">Имя: </string>
+    <string name="text_surname">Фамилия: </string>
+    <string name="hint_subject">Предмет для записи</string>
+    <string name="button_enter">Ввести информацию</string>
+    <string name="title_schedule">Выберите время</string>
+    <string name="hint_day">День недели</string>
+    <string name="hint_time">Время</string>
+    <string name="hint_comment">Комментарий</string>
+    <string name="button_ok">ОК</string>
+    <string name="button_back">Назад</string>
+    <string name="toast_success">Время занятия успешно передано!</string>
+    <string name="toast_fill">Заполните все поля</string>
+</resources>

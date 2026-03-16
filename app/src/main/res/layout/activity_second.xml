@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/background_blue"
+    android:padding="@dimen/padding_normal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_info"
+        android:textSize="@dimen/text_size_title"
+        android:textColor="@color/text_white"
+        android:textStyle="bold"
+        android:layout_marginBottom="@dimen/margin_large" />
+
+    <TextView
+        android:id="@+id/textSurname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/text_surname"
+        android:textSize="@dimen/text_size_normal"
+        android:textColor="@color/text_white"
+        android:layout_marginBottom="@dimen/margin_small" />
+
+    <TextView
+        android:id="@+id/textName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/text_name"
+        android:textSize="@dimen/text_size_normal"
+        android:textColor="@color/text_white"
+        android:layout_marginBottom="@dimen/margin_large" />
+
+    <EditText
+        android:id="@+id/editSubject"
+        android:layout_width="@dimen/edittext_width"
+        android:layout_height="@dimen/edittext_height"
+        android:hint="@string/hint_subject"
+        android:textColor="@color/text_black"
+        android:textColorHint="@android:color/darker_gray"
+        android:background="@android:color/white"
+        android:paddingStart="@dimen/padding_normal"
+        android:layout_marginBottom="@dimen/margin_medium" />
+
+    <Button
+        android:id="@+id/buttonEnter"
+        android:layout_width="@dimen/button_width"
+        android:layout_height="@dimen/button_height"
+        android:text="@string/button_enter"
+        android:textColor="@color/text_white"
+        android:backgroundTint="@color/button_cyan"
+        android:textSize="@dimen/text_size_normal" />
+
+</LinearLayout>
